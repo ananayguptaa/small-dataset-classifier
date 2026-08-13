@@ -1,0 +1,3 @@
+Verified test accuracy: 100.00%
+Training samples: 18
+Testing samples: 6
